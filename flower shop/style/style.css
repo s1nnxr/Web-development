@@ -1,0 +1,18 @@
+.price{
+    border-style: solid;
+    background-color: lawngreen;
+    margin: auto;
+    text-align: center;
+}
+
+.main{
+    text-align: center;
+    display: flex;
+    border-style: solid;
+    margin: auto;
+}
+
+.content{
+    
+    align-items: center;
+}
